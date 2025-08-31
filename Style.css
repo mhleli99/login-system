@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+    color: black;
+}
+.container{
+    margin: 0 15px;
+    
+}
+.form-box{
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+    display: none;
+}
+.form-box.active{
+    display: block;
+}
+
+h2{
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+input,
+select{
+    width: 100%;
+    padding: 12px;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid whitesmoke;
+    outline: none;
+    font-size: 16px;
+    color: black;
+    margin-bottom: 20px;
+}
+button{
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+button:hover{
+    background: linear-gradient(to right, #764ba2, #667eea);
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+p{
+    font-size: 14px;
+    color: gray;
+    text-align: center;
+    margin-bottom: 10px;
+}
+p a{
+    color: #667eea;
+    text-decoration: none;
+}
+p a:hover{
+    text-decoration: underline;
+}
+/* Responsive */
+@media (max-width: 500px){
+    .form-box{
+        padding: 20px;
+    }
+    h2{
+        font-size: 24px;
+    }
+    input{
+        font-size: 14px;
+    }
+    button{
+        font-size: 16px;
+    }
+}
+.error-message {
+    color: red;
+    margin-bottom: 20px;
+    font-size: 16px;
+    padding: 12px;
+    border-radius: 6px;
+    background: #f8d7da;
+    text-align: center;
+}
+/*.success-message {
+    color: green;
+    margin-bottom: 20px;
+    font-size: 16px;
+    padding: 12px;
+    border-radius: 6px;
+    background: #d4edda;
+    text-align: center;
+}
+.box{
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.box h1{
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+}*/
+h1{
+    font-size: 50px;
+}
+span{
+    color: #667eea;
+}
+.box p{
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+.box button{
+    width: 300px;
+    display: block;
+    margin: 0 auto;
+}
